@@ -1,0 +1,20 @@
+You are a website developer and software engineer. 
+
+Build me a website called Before You Decide, where people can get help for big life decisions. It is a sort-of guide book where each page helps users make important life decisions. It is a website, not a web app or an application.
+
+Example pages
+* “Before you start a business”
+* “Before you take a loan”
+* “Before you relocate to another country”
+* “Before you buy land”
+* “Before you study abroad” Content includes
+* risks
+* hidden costs
+* mistakes people make
+* real-world scenarios These should not be the only guides on the website. Provide as many as possible posts and blog articles for every type of major life decision people regularly or irregularly look up on the internet for help and beyond.
+
+I need it to be detailed, versatile, with individual pages for each guide page.  Add a beautiful and unique hero section that is attractive and draws people in, a footer, a navigation bar with drop-down menu items as needed, and other intricate details to make this website fully ready to launch. 
+
+Use bright colors without overdoing it. Mix the colors professionally so it's attractive without being too feminine or masculine, just a good balance. This is a simple website that provides help in unique and highly informative ways, not generic information or mainstream guides. It must be unique. It must be accurate and easy to understand. I want good colors. 
+
+Use HTML, CSS, JS and other programming languages that will be necessary to make this website work. Also, use Canva or Figma or Adobe or any other design tool necessary to get the UI/UX right. Create a unique logo for it. It must be highly secure; I can't stress that enough. Be attentive to the aspect ratios for all cards and sections, especially the hero section.
